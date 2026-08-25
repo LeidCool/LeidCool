@@ -73,19 +73,6 @@ A dedicated showcase of my Minecraft work — curated servers, modpacks, plugins
 
 <br>
 
-## 𓊈📊𓊉 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=LeidCool&show_icons=true&theme=radical&hide_border=true" alt="LeidCool's GitHub stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=LeidCool&theme=radical&hide_border=true" alt="LeidCool's streak stats" width="48%" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LeidCool&layout=compact&theme=radical&hide_border=true" alt="Top languages" width="48%" />
-
-</div>
-
-<br>
-
 ## 𓊈🌐𓊉 Connect With Me
 
 <div align="center">
